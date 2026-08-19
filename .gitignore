@@ -1,0 +1,25 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment / secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python test/cache files
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db

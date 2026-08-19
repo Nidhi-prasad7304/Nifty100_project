@@ -1,0 +1,329 @@
+rule_id,severity,dataset,column,row,message
+DQ-06,WARNING,profitandloss,opm_percentage,23,Operating Profit Margin mismatch | Company: ADANIENSOL | Year: 2024 | Calculated: 34.39% | Stored: 30.00%
+DQ-06,WARNING,profitandloss,opm_percentage,133,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2013 | Calculated: 30.58% | Stored: 1353.00%
+DQ-06,WARNING,profitandloss,opm_percentage,134,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2014 | Calculated: 31.47% | Stored: 2307.00%
+DQ-06,WARNING,profitandloss,opm_percentage,135,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2015 | Calculated: 31.36% | Stored: 3097.00%
+DQ-06,WARNING,profitandloss,opm_percentage,136,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2016 | Calculated: 32.61% | Stored: 3466.00%
+DQ-06,WARNING,profitandloss,opm_percentage,137,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2017 | Calculated: 53.45% | Stored: -5715.00%
+DQ-06,WARNING,profitandloss,opm_percentage,138,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2018 | Calculated: 63.12% | Stored: -10277.00%
+DQ-06,WARNING,profitandloss,opm_percentage,139,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2019 | Calculated: 49.39% | Stored: -5447.00%
+DQ-06,WARNING,profitandloss,opm_percentage,140,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2020 | Calculated: 55.98% | Stored: -9859.00%
+DQ-06,WARNING,profitandloss,opm_percentage,141,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2021 | Calculated: 50.12% | Stored: -2510.00%
+DQ-06,WARNING,profitandloss,opm_percentage,142,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2022 | Calculated: 44.47% | Stored: 3170.00%
+DQ-06,WARNING,profitandloss,opm_percentage,143,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2023 | Calculated: 34.16% | Stored: 13857.00%
+DQ-06,WARNING,profitandloss,opm_percentage,144,Operating Profit Margin mismatch | Company: AXISBANK | Year: 2024 | Calculated: 34.69% | Stored: 11952.00%
+DQ-06,WARNING,profitandloss,opm_percentage,145,Operating Profit Margin mismatch | Company: AXISBANK | Year: TTM | Calculated: 36.94% | Stored: 9061.00%
+DQ-06,WARNING,profitandloss,opm_percentage,172,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2015 | Calculated: 32.49% | Stored: 1367.00%
+DQ-06,WARNING,profitandloss,opm_percentage,173,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2016 | Calculated: 32.25% | Stored: 1986.00%
+DQ-06,WARNING,profitandloss,opm_percentage,174,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2017 | Calculated: 32.60% | Stored: 2867.00%
+DQ-06,WARNING,profitandloss,opm_percentage,175,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2018 | Calculated: 32.28% | Stored: 3935.00%
+DQ-06,WARNING,profitandloss,opm_percentage,176,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2019 | Calculated: 29.50% | Stored: 6310.00%
+DQ-06,WARNING,profitandloss,opm_percentage,177,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2020 | Calculated: 34.73% | Stored: 7608.00%
+DQ-06,WARNING,profitandloss,opm_percentage,178,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2021 | Calculated: 40.64% | Stored: 6314.00%
+DQ-06,WARNING,profitandloss,opm_percentage,179,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2022 | Calculated: 37.55% | Stored: 9906.00%
+DQ-06,WARNING,profitandloss,opm_percentage,180,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2023 | Calculated: 30.65% | Stored: 16018.00%
+DQ-06,WARNING,profitandloss,opm_percentage,181,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: 2024 | Calculated: 29.29% | Stored: 19987.00%
+DQ-06,WARNING,profitandloss,opm_percentage,182,Operating Profit Margin mismatch | Company: BAJFINANCE | Year: TTM | Calculated: 30.42% | Stored: 21417.00%
+DQ-06,WARNING,profitandloss,opm_percentage,183,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2013 | Calculated: 30.05% | Stored: 1006.00%
+DQ-06,WARNING,profitandloss,opm_percentage,184,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2014 | Calculated: 29.78% | Stored: 809.00%
+DQ-06,WARNING,profitandloss,opm_percentage,185,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2015 | Calculated: 29.98% | Stored: 902.00%
+DQ-06,WARNING,profitandloss,opm_percentage,186,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2016 | Calculated: 55.44% | Stored: -11700.00%
+DQ-06,WARNING,profitandloss,opm_percentage,187,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2017 | Calculated: 43.28% | Stored: -4372.00%
+DQ-06,WARNING,profitandloss,opm_percentage,188,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2018 | Calculated: 56.65% | Stored: -9197.00%
+DQ-06,WARNING,profitandloss,opm_percentage,189,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2019 | Calculated: 48.79% | Stored: -5414.00%
+DQ-06,WARNING,profitandloss,opm_percentage,190,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2020 | Calculated: 51.44% | Stored: -11728.00%
+DQ-06,WARNING,profitandloss,opm_percentage,191,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2021 | Calculated: 51.23% | Stored: -6957.00%
+DQ-06,WARNING,profitandloss,opm_percentage,192,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2022 | Calculated: 51.12% | Stored: -2948.00%
+DQ-06,WARNING,profitandloss,opm_percentage,193,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2023 | Calculated: 40.45% | Stored: 6329.00%
+DQ-06,WARNING,profitandloss,opm_percentage,194,Operating Profit Margin mismatch | Company: BANKBARODA | Year: 2024 | Calculated: 37.49% | Stored: 4102.00%
+DQ-06,WARNING,profitandloss,opm_percentage,195,Operating Profit Margin mismatch | Company: BANKBARODA | Year: TTM | Calculated: 37.42% | Stored: 3526.00%
+DQ-06,WARNING,profitandloss,opm_percentage,274,Operating Profit Margin mismatch | Company: CANBK | Year: 2013 | Calculated: 21.18% | Stored: 655.00%
+DQ-06,WARNING,profitandloss,opm_percentage,275,Operating Profit Margin mismatch | Company: CANBK | Year: 2014 | Calculated: 24.35% | Stored: -672.00%
+DQ-06,WARNING,profitandloss,opm_percentage,276,Operating Profit Margin mismatch | Company: CANBK | Year: 2015 | Calculated: 23.51% | Stored: -621.00%
+DQ-06,WARNING,profitandloss,opm_percentage,277,Operating Profit Margin mismatch | Company: CANBK | Year: 2016 | Calculated: 40.38% | Stored: -8008.00%
+DQ-06,WARNING,profitandloss,opm_percentage,278,Operating Profit Margin mismatch | Company: CANBK | Year: 2017 | Calculated: 37.85% | Stored: -5775.00%
+DQ-06,WARNING,profitandloss,opm_percentage,279,Operating Profit Margin mismatch | Company: CANBK | Year: 2018 | Calculated: 61.87% | Stored: -13350.00%
+DQ-06,WARNING,profitandloss,opm_percentage,280,Operating Profit Margin mismatch | Company: CANBK | Year: 2019 | Calculated: 56.73% | Stored: -11590.00%
+DQ-06,WARNING,profitandloss,opm_percentage,281,Operating Profit Margin mismatch | Company: CANBK | Year: 2020 | Calculated: 53.88% | Stored: -12867.00%
+DQ-06,WARNING,profitandloss,opm_percentage,282,Operating Profit Margin mismatch | Company: CANBK | Year: 2021 | Calculated: 61.83% | Stored: -18367.00%
+DQ-06,WARNING,profitandloss,opm_percentage,283,Operating Profit Margin mismatch | Company: CANBK | Year: 2022 | Calculated: 58.39% | Stored: -13657.00%
+DQ-06,WARNING,profitandloss,opm_percentage,284,Operating Profit Margin mismatch | Company: CANBK | Year: 2023 | Calculated: 49.80% | Stored: -9877.00%
+DQ-06,WARNING,profitandloss,opm_percentage,285,Operating Profit Margin mismatch | Company: CANBK | Year: 2024 | Calculated: 41.75% | Stored: -7745.00%
+DQ-06,WARNING,profitandloss,opm_percentage,286,Operating Profit Margin mismatch | Company: CANBK | Year: TTM | Calculated: 40.23% | Stored: -8985.00%
+DQ-06,WARNING,profitandloss,opm_percentage,287,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2013 | Calculated: 26.77% | Stored: 472.00%
+DQ-06,WARNING,profitandloss,opm_percentage,288,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2014 | Calculated: 28.42% | Stored: 578.00%
+DQ-06,WARNING,profitandloss,opm_percentage,289,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2015 | Calculated: 28.56% | Stored: 696.00%
+DQ-06,WARNING,profitandloss,opm_percentage,290,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2016 | Calculated: 30.04% | Stored: 899.00%
+DQ-06,WARNING,profitandloss,opm_percentage,291,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2017 | Calculated: 28.16% | Stored: 1143.00%
+DQ-06,WARNING,profitandloss,opm_percentage,292,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2018 | Calculated: 26.10% | Stored: 1451.00%
+DQ-06,WARNING,profitandloss,opm_percentage,293,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2019 | Calculated: 22.96% | Stored: 1888.00%
+DQ-06,WARNING,profitandloss,opm_percentage,294,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2020 | Calculated: 27.79% | Stored: 1699.00%
+DQ-06,WARNING,profitandloss,opm_percentage,295,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2021 | Calculated: 30.40% | Stored: 2094.00%
+DQ-06,WARNING,profitandloss,opm_percentage,296,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2022 | Calculated: 28.83% | Stored: 2924.00%
+DQ-06,WARNING,profitandloss,opm_percentage,297,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2023 | Calculated: 28.10% | Stored: 3515.00%
+DQ-06,WARNING,profitandloss,opm_percentage,298,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: 2024 | Calculated: 28.10% | Stored: 4548.00%
+DQ-06,WARNING,profitandloss,opm_percentage,299,Operating Profit Margin mismatch | Company: CHOLAFIN | Year: TTM | Calculated: 28.67% | Stored: 5175.00%
+DQ-06,WARNING,profitandloss,opm_percentage,300,Operating Profit Margin mismatch | Company: CIPLA | Year: 2013 | Calculated: 73.26% | Stored: 2214.00%
+DQ-06,WARNING,profitandloss,opm_percentage,301,Operating Profit Margin mismatch | Company: CIPLA | Year: 2014 | Calculated: 78.90% | Stored: 2147.00%
+DQ-06,WARNING,profitandloss,opm_percentage,302,Operating Profit Margin mismatch | Company: CIPLA | Year: 2015 | Calculated: 80.94% | Stored: 2163.00%
+DQ-06,WARNING,profitandloss,opm_percentage,303,Operating Profit Margin mismatch | Company: CIPLA | Year: 2016 | Calculated: 82.02% | Stored: 2480.00%
+DQ-06,WARNING,profitandloss,opm_percentage,304,Operating Profit Margin mismatch | Company: CIPLA | Year: 2017 | Calculated: 82.66% | Stored: 2496.00%
+DQ-06,WARNING,profitandloss,opm_percentage,305,Operating Profit Margin mismatch | Company: CIPLA | Year: 2018 | Calculated: 81.35% | Stored: 2826.00%
+DQ-06,WARNING,profitandloss,opm_percentage,306,Operating Profit Margin mismatch | Company: CIPLA | Year: 2019 | Calculated: 81.07% | Stored: 3097.00%
+DQ-06,WARNING,profitandloss,opm_percentage,307,Operating Profit Margin mismatch | Company: CIPLA | Year: 2020 | Calculated: 81.29% | Stored: 3206.00%
+DQ-06,WARNING,profitandloss,opm_percentage,308,Operating Profit Margin mismatch | Company: CIPLA | Year: 2021 | Calculated: 77.80% | Stored: 4252.00%
+DQ-06,WARNING,profitandloss,opm_percentage,309,Operating Profit Margin mismatch | Company: CIPLA | Year: 2022 | Calculated: 79.08% | Stored: 4553.00%
+DQ-06,WARNING,profitandloss,opm_percentage,310,Operating Profit Margin mismatch | Company: CIPLA | Year: 2023 | Calculated: 77.91% | Stored: 5027.00%
+DQ-06,WARNING,profitandloss,opm_percentage,311,Operating Profit Margin mismatch | Company: CIPLA | Year: 2024 | Calculated: 75.59% | Stored: 6291.00%
+DQ-06,WARNING,profitandloss,opm_percentage,312,Operating Profit Margin mismatch | Company: CIPLA | Year: TTM | Calculated: 74.40% | Stored: 6906.00%
+DQ-06,WARNING,profitandloss,opm_percentage,313,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2013 | Calculated: 73.52% | Stored: 18087.00%
+DQ-06,WARNING,profitandloss,opm_percentage,314,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2014 | Calculated: 74.84% | Stored: 17766.00%
+DQ-06,WARNING,profitandloss,opm_percentage,315,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2015 | Calculated: 76.60% | Stored: 17343.00%
+DQ-06,WARNING,profitandloss,opm_percentage,316,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2016 | Calculated: 75.96% | Stored: 18714.00%
+DQ-06,WARNING,profitandloss,opm_percentage,317,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2017 | Calculated: 84.07% | Stored: 12448.00%
+DQ-06,WARNING,profitandloss,opm_percentage,318,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2018 | Calculated: 89.10% | Stored: 9288.00%
+DQ-06,WARNING,profitandloss,opm_percentage,319,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2019 | Calculated: 74.89% | Stored: 25007.00%
+DQ-06,WARNING,profitandloss,opm_percentage,320,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2020 | Calculated: 77.54% | Stored: 21581.00%
+DQ-06,WARNING,profitandloss,opm_percentage,321,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2021 | Calculated: 79.31% | Stored: 18628.00%
+DQ-06,WARNING,profitandloss,opm_percentage,322,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2022 | Calculated: 77.47% | Stored: 24721.00%
+DQ-06,WARNING,profitandloss,opm_percentage,323,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2023 | Calculated: 68.01% | Stored: 44232.00%
+DQ-06,WARNING,profitandloss,opm_percentage,324,Operating Profit Margin mismatch | Company: COALINDIA | Year: 2024 | Calculated: 66.29% | Stored: 47971.00%
+DQ-06,WARNING,profitandloss,opm_percentage,325,Operating Profit Margin mismatch | Company: COALINDIA | Year: TTM | Calculated: 66.78% | Stored: 46610.00%
+DQ-06,WARNING,profitandloss,opm_percentage,482,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2013 | Calculated: 35.22% | Stored: 3534.00%
+DQ-06,WARNING,profitandloss,opm_percentage,483,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2014 | Calculated: 31.74% | Stored: 5602.00%
+DQ-06,WARNING,profitandloss,opm_percentage,484,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2015 | Calculated: 31.90% | Stored: 7214.00%
+DQ-06,WARNING,profitandloss,opm_percentage,485,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2016 | Calculated: 31.75% | Stored: 9037.00%
+DQ-06,WARNING,profitandloss,opm_percentage,486,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2017 | Calculated: 32.56% | Stored: 11374.00%
+DQ-06,WARNING,profitandloss,opm_percentage,487,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2018 | Calculated: 34.63% | Stored: 13374.00%
+DQ-06,WARNING,profitandloss,opm_percentage,488,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2019 | Calculated: 33.15% | Stored: 16592.00%
+DQ-06,WARNING,profitandloss,opm_percentage,489,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2020 | Calculated: 37.20% | Stored: 14593.00%
+DQ-06,WARNING,profitandloss,opm_percentage,490,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2021 | Calculated: 40.81% | Stored: 16848.00%
+DQ-06,WARNING,profitandloss,opm_percentage,491,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2022 | Calculated: 41.61% | Stored: 20795.00%
+DQ-06,WARNING,profitandloss,opm_percentage,492,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2023 | Calculated: 36.92% | Stored: 29932.00%
+DQ-06,WARNING,profitandloss,opm_percentage,493,Operating Profit Margin mismatch | Company: HDFCBANK | Year: 2024 | Calculated: 61.41% | Stored: -44685.00%
+DQ-06,WARNING,profitandloss,opm_percentage,494,Operating Profit Margin mismatch | Company: HDFCBANK | Year: TTM | Calculated: 62.61% | Stored: -57587.00%
+DQ-06,WARNING,profitandloss,opm_percentage,495,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2013 | Calculated: 96.27% | Stored: 525.00%
+DQ-06,WARNING,profitandloss,opm_percentage,496,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2014 | Calculated: 96.48% | Stored: 605.00%
+DQ-06,WARNING,profitandloss,opm_percentage,497,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2015 | Calculated: 96.79% | Stored: 874.00%
+DQ-06,WARNING,profitandloss,opm_percentage,498,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2016 | Calculated: 94.74% | Stored: 953.00%
+DQ-06,WARNING,profitandloss,opm_percentage,499,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2017 | Calculated: 96.83% | Stored: 972.00%
+DQ-06,WARNING,profitandloss,opm_percentage,500,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2018 | Calculated: 96.67% | Stored: 1074.00%
+DQ-06,WARNING,profitandloss,opm_percentage,501,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2019 | Calculated: 96.87% | Stored: 1215.00%
+DQ-06,WARNING,profitandloss,opm_percentage,502,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2020 | Calculated: 96.12% | Stored: 1141.00%
+DQ-06,WARNING,profitandloss,opm_percentage,503,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2021 | Calculated: 98.27% | Stored: 1235.00%
+DQ-06,WARNING,profitandloss,opm_percentage,504,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2022 | Calculated: 98.84% | Stored: 778.00%
+DQ-06,WARNING,profitandloss,opm_percentage,505,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2023 | Calculated: 99.89% | Stored: 80.00%
+DQ-06,WARNING,profitandloss,opm_percentage,506,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: 2024 | Calculated: 99.48% | Stored: 531.00%
+DQ-06,WARNING,profitandloss,opm_percentage,507,Operating Profit Margin mismatch | Company: HDFCLIFE | Year: TTM | Calculated: 99.28% | Stored: 725.00%
+DQ-06,WARNING,profitandloss,opm_percentage,508,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2014 | Calculated: 85.94% | Stored: 3553.00%
+DQ-06,WARNING,profitandloss,opm_percentage,509,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2015 | Calculated: 87.22% | Stored: 3520.00%
+DQ-06,WARNING,profitandloss,opm_percentage,510,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2016 | Calculated: 84.45% | Stored: 4424.00%
+DQ-06,WARNING,profitandloss,opm_percentage,511,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2017 | Calculated: 83.97% | Stored: 4585.00%
+DQ-06,WARNING,profitandloss,opm_percentage,512,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2018 | Calculated: 83.57% | Stored: 5334.00%
+DQ-06,WARNING,profitandloss,opm_percentage,513,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2019 | Calculated: 85.21% | Stored: 5025.00%
+DQ-06,WARNING,profitandloss,opm_percentage,514,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2020 | Calculated: 86.09% | Stored: 4070.00%
+DQ-06,WARNING,profitandloss,opm_percentage,515,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2021 | Calculated: 86.90% | Stored: 4058.00%
+DQ-06,WARNING,profitandloss,opm_percentage,516,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2022 | Calculated: 88.98% | Stored: 3256.00%
+DQ-06,WARNING,profitandloss,opm_percentage,517,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2023 | Calculated: 88.00% | Stored: 4099.00%
+DQ-06,WARNING,profitandloss,opm_percentage,518,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: 2024 | Calculated: 86.15% | Stored: 5235.00%
+DQ-06,WARNING,profitandloss,opm_percentage,519,Operating Profit Margin mismatch | Company: HEROMOTOCO | Year: TTM | Calculated: 86.13% | Stored: 5561.00%
+DQ-06,WARNING,profitandloss,opm_percentage,520,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2013 | Calculated: 90.40% | Stored: 7699.00%
+DQ-06,WARNING,profitandloss,opm_percentage,521,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2014 | Calculated: 90.85% | Stored: 8024.00%
+DQ-06,WARNING,profitandloss,opm_percentage,522,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2015 | Calculated: 91.52% | Stored: 8844.00%
+DQ-06,WARNING,profitandloss,opm_percentage,523,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2016 | Calculated: 92.12% | Stored: 7778.00%
+DQ-06,WARNING,profitandloss,opm_percentage,524,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2017 | Calculated: 87.71% | Stored: 12317.00%
+DQ-06,WARNING,profitandloss,opm_percentage,525,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2018 | Calculated: 88.11% | Stored: 13695.00%
+DQ-06,WARNING,profitandloss,opm_percentage,526,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2019 | Calculated: 88.12% | Stored: 15511.00%
+DQ-06,WARNING,profitandloss,opm_percentage,527,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2020 | Calculated: 87.89% | Stored: 14306.00%
+DQ-06,WARNING,profitandloss,opm_percentage,528,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2021 | Calculated: 86.70% | Stored: 17559.00%
+DQ-06,WARNING,profitandloss,opm_percentage,529,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2022 | Calculated: 85.47% | Stored: 28347.00%
+DQ-06,WARNING,profitandloss,opm_percentage,530,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2023 | Calculated: 89.85% | Stored: 22666.00%
+DQ-06,WARNING,profitandloss,opm_percentage,531,Operating Profit Margin mismatch | Company: HINDALCO | Year: 2024 | Calculated: 88.95% | Stored: 23872.00%
+DQ-06,WARNING,profitandloss,opm_percentage,532,Operating Profit Margin mismatch | Company: HINDALCO | Year: TTM | Calculated: 87.53% | Stored: 27931.00%
+DQ-06,WARNING,profitandloss,opm_percentage,533,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2013 | Calculated: 84.37% | Stored: 4220.00%
+DQ-06,WARNING,profitandloss,opm_percentage,534,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2014 | Calculated: 83.72% | Stored: 4759.00%
+DQ-06,WARNING,profitandloss,opm_percentage,535,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2015 | Calculated: 83.07% | Stored: 5412.00%
+DQ-06,WARNING,profitandloss,opm_percentage,536,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2016 | Calculated: 81.64% | Stored: 5910.00%
+DQ-06,WARNING,profitandloss,opm_percentage,537,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2017 | Calculated: 80.92% | Stored: 6328.00%
+DQ-06,WARNING,profitandloss,opm_percentage,538,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2018 | Calculated: 78.90% | Stored: 7499.00%
+DQ-06,WARNING,profitandloss,opm_percentage,539,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2019 | Calculated: 77.41% | Stored: 8880.00%
+DQ-06,WARNING,profitandloss,opm_percentage,540,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2020 | Calculated: 75.21% | Stored: 9861.00%
+DQ-06,WARNING,profitandloss,opm_percentage,541,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2021 | Calculated: 75.28% | Stored: 11626.00%
+DQ-06,WARNING,profitandloss,opm_percentage,542,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2022 | Calculated: 75.49% | Stored: 12857.00%
+DQ-06,WARNING,profitandloss,opm_percentage,543,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2023 | Calculated: 76.65% | Stored: 14147.00%
+DQ-06,WARNING,profitandloss,opm_percentage,544,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: 2024 | Calculated: 76.32% | Stored: 14659.00%
+DQ-06,WARNING,profitandloss,opm_percentage,545,Operating Profit Margin mismatch | Company: HINDUNILVR | Year: TTM | Calculated: 76.45% | Stored: 14759.00%
+DQ-06,WARNING,profitandloss,opm_percentage,546,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2013 | Calculated: 70.59% | Stored: -15085.00%
+DQ-06,WARNING,profitandloss,opm_percentage,547,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2014 | Calculated: 66.40% | Stored: -13084.00%
+DQ-06,WARNING,profitandloss,opm_percentage,548,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2015 | Calculated: 70.53% | Stored: -16120.00%
+DQ-06,WARNING,profitandloss,opm_percentage,549,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2016 | Calculated: 88.12% | Stored: -26955.00%
+DQ-06,WARNING,profitandloss,opm_percentage,550,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2017 | Calculated: 104.76% | Stored: -37737.00%
+DQ-06,WARNING,profitandloss,opm_percentage,551,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2018 | Calculated: 117.12% | Stored: -44906.00%
+DQ-06,WARNING,profitandloss,opm_percentage,552,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2019 | Calculated: 116.38% | Stored: -50971.00%
+DQ-06,WARNING,profitandloss,opm_percentage,553,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2020 | Calculated: 100.62% | Stored: -45190.00%
+DQ-06,WARNING,profitandloss,opm_percentage,554,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2021 | Calculated: 102.41% | Stored: -44805.00%
+DQ-06,WARNING,profitandloss,opm_percentage,555,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2022 | Calculated: 84.69% | Stored: -26558.00%
+DQ-06,WARNING,profitandloss,opm_percentage,556,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2023 | Calculated: 72.57% | Stored: -17341.00%
+DQ-06,WARNING,profitandloss,opm_percentage,557,Operating Profit Margin mismatch | Company: ICICIBANK | Year: 2024 | Calculated: 62.41% | Stored: -14152.00%
+DQ-06,WARNING,profitandloss,opm_percentage,558,Operating Profit Margin mismatch | Company: ICICIBANK | Year: TTM | Calculated: 69.63% | Stored: -31575.00%
+DQ-06,WARNING,profitandloss,opm_percentage,559,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2013 | Calculated: 104.46% | Stored: -178.00%
+DQ-06,WARNING,profitandloss,opm_percentage,560,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2014 | Calculated: 105.19% | Stored: -225.00%
+DQ-06,WARNING,profitandloss,opm_percentage,561,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2015 | Calculated: 105.24% | Stored: -221.00%
+DQ-06,WARNING,profitandloss,opm_percentage,562,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2016 | Calculated: 87.34% | Stored: 764.00%
+DQ-06,WARNING,profitandloss,opm_percentage,563,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2017 | Calculated: 87.78% | Stored: 919.00%
+DQ-06,WARNING,profitandloss,opm_percentage,564,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2018 | Calculated: 103.79% | Stored: -262.00%
+DQ-06,WARNING,profitandloss,opm_percentage,565,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2019 | Calculated: 85.05% | Stored: 1669.00%
+DQ-06,WARNING,profitandloss,opm_percentage,566,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2020 | Calculated: 84.61% | Stored: 1772.00%
+DQ-06,WARNING,profitandloss,opm_percentage,567,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2021 | Calculated: 82.97% | Stored: 2072.00%
+DQ-06,WARNING,profitandloss,opm_percentage,568,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2022 | Calculated: 93.66% | Stored: 1016.00%
+DQ-06,WARNING,profitandloss,opm_percentage,569,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2023 | Calculated: 92.93% | Stored: 1264.00%
+DQ-06,WARNING,profitandloss,opm_percentage,570,Operating Profit Margin mismatch | Company: ICICIGI | Year: 2024 | Calculated: 87.42% | Stored: 2577.00%
+DQ-06,WARNING,profitandloss,opm_percentage,571,Operating Profit Margin mismatch | Company: ICICIGI | Year: TTM | Calculated: 85.57% | Stored: 3363.00%
+DQ-06,WARNING,profitandloss,opm_percentage,572,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2013 | Calculated: 96.28% | Stored: 745.00%
+DQ-06,WARNING,profitandloss,opm_percentage,573,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2014 | Calculated: 93.13% | Stored: 1504.00%
+DQ-06,WARNING,profitandloss,opm_percentage,574,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2015 | Calculated: 95.20% | Stored: 1655.00%
+DQ-06,WARNING,profitandloss,opm_percentage,575,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2016 | Calculated: 91.17% | Stored: 1842.00%
+DQ-06,WARNING,profitandloss,opm_percentage,576,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2017 | Calculated: 95.22% | Stored: 1806.00%
+DQ-06,WARNING,profitandloss,opm_percentage,577,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2018 | Calculated: 95.44% | Stored: 1771.00%
+DQ-06,WARNING,profitandloss,opm_percentage,578,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2019 | Calculated: 98.70% | Stored: 541.00%
+DQ-06,WARNING,profitandloss,opm_percentage,579,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2020 | Calculated: 101.52% | Stored: -319.00%
+DQ-06,WARNING,profitandloss,opm_percentage,580,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2021 | Calculated: 100.47% | Stored: -390.00%
+DQ-06,WARNING,profitandloss,opm_percentage,581,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2022 | Calculated: 103.40% | Stored: -2163.00%
+DQ-06,WARNING,profitandloss,opm_percentage,582,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2023 | Calculated: 103.48% | Stored: -1757.00%
+DQ-06,WARNING,profitandloss,opm_percentage,583,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: 2024 | Calculated: 102.03% | Stored: -1829.00%
+DQ-06,WARNING,profitandloss,opm_percentage,584,Operating Profit Margin mismatch | Company: ICICIPRULI | Year: TTM | Calculated: 99.59% | Stored: 321.00%
+DQ-06,WARNING,profitandloss,opm_percentage,585,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2013 | Calculated: 27.88% | Stored: 286.00%
+DQ-06,WARNING,profitandloss,opm_percentage,586,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2014 | Calculated: 30.95% | Stored: 335.00%
+DQ-06,WARNING,profitandloss,opm_percentage,587,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2015 | Calculated: 32.33% | Stored: 288.00%
+DQ-06,WARNING,profitandloss,opm_percentage,588,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2016 | Calculated: 35.28% | Stored: 329.00%
+DQ-06,WARNING,profitandloss,opm_percentage,589,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2017 | Calculated: 39.46% | Stored: 379.00%
+DQ-06,WARNING,profitandloss,opm_percentage,590,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2018 | Calculated: 37.93% | Stored: 942.00%
+DQ-06,WARNING,profitandloss,opm_percentage,591,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2019 | Calculated: 41.70% | Stored: -437.00%
+DQ-06,WARNING,profitandloss,opm_percentage,592,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2020 | Calculated: 43.81% | Stored: -553.00%
+DQ-06,WARNING,profitandloss,opm_percentage,593,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2021 | Calculated: 55.16% | Stored: -2469.00%
+DQ-06,WARNING,profitandloss,opm_percentage,594,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2022 | Calculated: 51.39% | Stored: -839.00%
+DQ-06,WARNING,profitandloss,opm_percentage,595,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2023 | Calculated: 42.69% | Stored: 2067.00%
+DQ-06,WARNING,profitandloss,opm_percentage,596,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: 2024 | Calculated: 38.55% | Stored: 2978.00%
+DQ-06,WARNING,profitandloss,opm_percentage,597,Operating Profit Margin mismatch | Company: INDUSINDBK | Year: TTM | Calculated: 41.03% | Stored: 1323.00%
+DQ-06,WARNING,profitandloss,opm_percentage,674,Operating Profit Margin mismatch | Company: JIOFIN | Year: 2023 | Calculated: 86.67% | Stored: 88.00%
+DQ-06,WARNING,profitandloss,opm_percentage,703,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2013 | Calculated: 60.92% | Stored: -1789.00%
+DQ-06,WARNING,profitandloss,opm_percentage,704,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2014 | Calculated: 58.84% | Stored: -1379.00%
+DQ-06,WARNING,profitandloss,opm_percentage,705,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2015 | Calculated: 72.96% | Stored: -3366.00%
+DQ-06,WARNING,profitandloss,opm_percentage,706,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2016 | Calculated: 56.57% | Stored: -2263.00%
+DQ-06,WARNING,profitandloss,opm_percentage,707,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2017 | Calculated: 66.44% | Stored: -3965.00%
+DQ-06,WARNING,profitandloss,opm_percentage,708,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2018 | Calculated: 66.87% | Stored: -4141.00%
+DQ-06,WARNING,profitandloss,opm_percentage,709,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2019 | Calculated: 66.23% | Stored: -5114.00%
+DQ-06,WARNING,profitandloss,opm_percentage,710,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2020 | Calculated: 67.45% | Stored: -5005.00%
+DQ-06,WARNING,profitandloss,opm_percentage,711,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2021 | Calculated: 90.83% | Stored: -9958.00%
+DQ-06,WARNING,profitandloss,opm_percentage,712,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2022 | Calculated: 90.98% | Stored: -8512.00%
+DQ-06,WARNING,profitandloss,opm_percentage,713,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2023 | Calculated: 79.44% | Stored: -5746.00%
+DQ-06,WARNING,profitandloss,opm_percentage,714,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: 2024 | Calculated: 83.67% | Stored: -13382.00%
+DQ-06,WARNING,profitandloss,opm_percentage,715,Operating Profit Margin mismatch | Company: KOTAKBANK | Year: TTM | Calculated: 79.42% | Stored: -14146.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1019,Operating Profit Margin mismatch | Company: SUNPHARMA | Year: 2024 | Calculated: 26.84% | Stored: 28.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1151,Operating Profit Margin mismatch | Company: INDIGO | Year: 2013 | Calculated: 90.71% | Stored: 855.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1152,Operating Profit Margin mismatch | Company: INDIGO | Year: 2014 | Calculated: 96.11% | Stored: 433.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1153,Operating Profit Margin mismatch | Company: INDIGO | Year: 2015 | Calculated: 86.33% | Stored: 1904.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1154,Operating Profit Margin mismatch | Company: INDIGO | Year: 2016 | Calculated: 80.40% | Stored: 3164.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1155,Operating Profit Margin mismatch | Company: INDIGO | Year: 2017 | Calculated: 88.06% | Stored: 2219.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1156,Operating Profit Margin mismatch | Company: INDIGO | Year: 2018 | Calculated: 86.84% | Stored: 3030.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1157,Operating Profit Margin mismatch | Company: INDIGO | Year: 2019 | Calculated: 100.53% | Stored: -151.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1158,Operating Profit Margin mismatch | Company: INDIGO | Year: 2020 | Calculated: 88.62% | Stored: 4069.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1159,Operating Profit Margin mismatch | Company: INDIGO | Year: 2021 | Calculated: 99.98% | Stored: 2.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1160,Operating Profit Margin mismatch | Company: INDIGO | Year: 2022 | Calculated: 97.85% | Stored: 558.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1161,Operating Profit Margin mismatch | Company: INDIGO | Year: 2023 | Calculated: 88.02% | Stored: 6521.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1162,Operating Profit Margin mismatch | Company: INDIGO | Year: 2024 | Calculated: 76.30% | Stored: 16331.00%
+DQ-06,WARNING,profitandloss,opm_percentage,1163,Operating Profit Margin mismatch | Company: INDIGO | Year: TTM | Calculated: 79.20% | Stored: 15908.00%
+DQ-04,WARNING,balancesheet,,12,Duplicate company-year
+DQ-04,WARNING,balancesheet,,24,Duplicate company-year
+DQ-04,WARNING,balancesheet,,37,Duplicate company-year
+DQ-04,WARNING,balancesheet,,46,Duplicate company-year
+DQ-04,WARNING,balancesheet,,59,Duplicate company-year
+DQ-04,WARNING,balancesheet,,72,Duplicate company-year
+DQ-04,WARNING,balancesheet,,85,Duplicate company-year
+DQ-04,WARNING,balancesheet,,98,Duplicate company-year
+DQ-04,WARNING,balancesheet,,111,Duplicate company-year
+DQ-04,WARNING,balancesheet,,119,Duplicate company-year
+DQ-04,WARNING,balancesheet,,144,Duplicate company-year
+DQ-04,WARNING,balancesheet,,157,Duplicate company-year
+DQ-04,WARNING,balancesheet,,170,Duplicate company-year
+DQ-04,WARNING,balancesheet,,181,Duplicate company-year
+DQ-04,WARNING,balancesheet,,206,Duplicate company-year
+DQ-04,WARNING,balancesheet,,219,Duplicate company-year
+DQ-04,WARNING,balancesheet,,232,Duplicate company-year
+DQ-04,WARNING,balancesheet,,245,Duplicate company-year
+DQ-04,WARNING,balancesheet,,258,Duplicate company-year
+DQ-04,WARNING,balancesheet,,271,Duplicate company-year
+DQ-04,WARNING,balancesheet,,296,Duplicate company-year
+DQ-04,WARNING,balancesheet,,309,Duplicate company-year
+DQ-04,WARNING,balancesheet,,322,Duplicate company-year
+DQ-04,WARNING,balancesheet,,335,Duplicate company-year
+DQ-04,WARNING,balancesheet,,348,Duplicate company-year
+DQ-04,WARNING,balancesheet,,361,Duplicate company-year
+DQ-04,WARNING,balancesheet,,374,Duplicate company-year
+DQ-04,WARNING,balancesheet,,387,Duplicate company-year
+DQ-04,WARNING,balancesheet,,400,Duplicate company-year
+DQ-04,WARNING,balancesheet,,413,Duplicate company-year
+DQ-04,WARNING,balancesheet,,426,Duplicate company-year
+DQ-04,WARNING,balancesheet,,439,Duplicate company-year
+DQ-04,WARNING,balancesheet,,449,Duplicate company-year
+DQ-04,WARNING,balancesheet,,462,Duplicate company-year
+DQ-04,WARNING,balancesheet,,475,Duplicate company-year
+DQ-04,WARNING,balancesheet,,500,Duplicate company-year
+DQ-04,WARNING,balancesheet,,512,Duplicate company-year
+DQ-04,WARNING,balancesheet,,525,Duplicate company-year
+DQ-04,WARNING,balancesheet,,538,Duplicate company-year
+DQ-04,WARNING,balancesheet,,563,Duplicate company-year
+DQ-04,WARNING,balancesheet,,576,Duplicate company-year
+DQ-04,WARNING,balancesheet,,589,Duplicate company-year
+DQ-04,WARNING,balancesheet,,614,Duplicate company-year
+DQ-04,WARNING,balancesheet,,627,Duplicate company-year
+DQ-04,WARNING,balancesheet,,638,Duplicate company-year
+DQ-04,WARNING,balancesheet,,651,Duplicate company-year
+DQ-04,WARNING,balancesheet,,664,Duplicate company-year
+DQ-04,WARNING,balancesheet,,677,Duplicate company-year
+DQ-04,WARNING,balancesheet,,690,Duplicate company-year
+DQ-04,WARNING,balancesheet,,703,Duplicate company-year
+DQ-04,WARNING,balancesheet,,716,Duplicate company-year
+DQ-04,WARNING,balancesheet,,729,Duplicate company-year
+DQ-04,WARNING,balancesheet,,742,Duplicate company-year
+DQ-04,WARNING,balancesheet,,755,Duplicate company-year
+DQ-04,WARNING,balancesheet,,768,Duplicate company-year
+DQ-04,WARNING,balancesheet,,781,Duplicate company-year
+DQ-04,WARNING,balancesheet,,794,Duplicate company-year
+DQ-04,WARNING,balancesheet,,807,Duplicate company-year
+DQ-04,WARNING,balancesheet,,814,Duplicate company-year
+DQ-04,WARNING,balancesheet,,839,Duplicate company-year
+DQ-04,WARNING,balancesheet,,852,Duplicate company-year
+DQ-04,WARNING,balancesheet,,855,Duplicate company-year
+DQ-04,WARNING,balancesheet,,868,Duplicate company-year
+DQ-04,WARNING,balancesheet,,881,Duplicate company-year
+DQ-04,WARNING,balancesheet,,894,Duplicate company-year
+DQ-04,WARNING,balancesheet,,919,Duplicate company-year
+DQ-04,WARNING,balancesheet,,932,Duplicate company-year
+DQ-04,WARNING,balancesheet,,945,Duplicate company-year
+DQ-04,WARNING,balancesheet,,958,Duplicate company-year
+DQ-04,WARNING,balancesheet,,971,Duplicate company-year
+DQ-04,WARNING,balancesheet,,984,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1009,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1022,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1035,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1048,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1061,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1074,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1087,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1100,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1113,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1126,Duplicate company-year
+DQ-04,WARNING,balancesheet,,1139,Duplicate company-year
+DQ-10,WARNING,cashflow,net_cash_flow,1069,Cash Flow mismatch
+DQ-04,WARNING,cashflow,,24,Duplicate company-year
+DQ-04,WARNING,cashflow,,25,Duplicate company-year
+DQ-04,WARNING,cashflow,,26,Duplicate company-year
+DQ-04,WARNING,cashflow,,27,Duplicate company-year
+DQ-04,WARNING,cashflow,,28,Duplicate company-year
+DQ-04,WARNING,cashflow,,29,Duplicate company-year
+DQ-04,WARNING,cashflow,,30,Duplicate company-year
+DQ-04,WARNING,cashflow,,31,Duplicate company-year
+DQ-04,WARNING,cashflow,,32,Duplicate company-year
+DQ-04,WARNING,cashflow,,33,Duplicate company-year
+DQ-04,WARNING,cashflow,,34,Duplicate company-year

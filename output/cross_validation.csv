@@ -1,0 +1,25 @@
+company_id,metric_type,period_years,parsed_value_pct,computed_value_pct,divergence_pct,manual_review,reason
+HDFCBANK,compounded_sales_growth,10,21.0,,,True,Ratio Engine does not contain 10-year compounded_sales_growth
+HDFCBANK,compounded_profit_growth,10,22.0,,,True,Ratio Engine does not contain 10-year compounded_profit_growth
+SBILIFE,compounded_sales_growth,5,24.0,24.69,2.79,False,Within 5% tolerance
+SBILIFE,compounded_profit_growth,5,6.0,5.9,1.69,False,Within 5% tolerance
+SBILIFE,compounded_sales_growth,3,17.0,16.73,1.61,False,Within 5% tolerance
+SBILIFE,compounded_profit_growth,3,9.0,,,True,Ratio Engine does not contain 3-year compounded_profit_growth
+TCS,compounded_sales_growth,10,11.0,,,True,Ratio Engine does not contain 10-year compounded_sales_growth
+TCS,compounded_profit_growth,10,9.0,,,True,Ratio Engine does not contain 10-year compounded_profit_growth
+TCS,compounded_sales_growth,5,10.0,8.95,11.73,True,Divergence > 5%
+TCS,compounded_profit_growth,5,8.0,7.28,9.89,True,Divergence > 5%
+TCS,compounded_sales_growth,3,14.0,7.9,77.22,True,Divergence > 5%
+TCS,compounded_profit_growth,3,12.0,,,True,Ratio Engine does not contain 3-year compounded_profit_growth
+HDFCBANK,compounded_sales_growth,5,22.0,21.95,0.23,False,Within 5% tolerance
+HDFCBANK,compounded_profit_growth,5,23.0,23.87,3.64,False,Within 5% tolerance
+HDFCBANK,compounded_sales_growth,3,30.0,30.19,0.63,False,Within 5% tolerance
+HDFCBANK,compounded_profit_growth,3,26.0,,,True,Ratio Engine does not contain 3-year compounded_profit_growth
+INFY,compounded_sales_growth,10,12.0,,,True,Ratio Engine does not contain 10-year compounded_sales_growth
+INFY,compounded_profit_growth,10,9.0,,,True,Ratio Engine does not contain 10-year compounded_profit_growth
+INFY,compounded_sales_growth,5,13.0,11.1,17.12,True,Divergence > 5%
+INFY,compounded_profit_growth,5,11.0,9.55,15.18,True,Divergence > 5%
+INFY,compounded_sales_growth,3,5.0,8.1,38.27,True,Divergence > 5%
+INFY,compounded_profit_growth,3,10.0,,,True,Ratio Engine does not contain 3-year compounded_profit_growth
+SBILIFE,compounded_sales_growth,10,23.0,,,True,Ratio Engine does not contain 10-year compounded_sales_growth
+SBILIFE,compounded_profit_growth,10,9.0,,,True,Ratio Engine does not contain 10-year compounded_profit_growth

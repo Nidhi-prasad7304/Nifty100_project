@@ -1,0 +1,11 @@
+file_name,table_name,rows_loaded,load_time,status
+companies.xlsx,companies,92,2026-08-16 18:19:51,SUCCESS
+profitandloss.xlsx,profitandloss,1164,2026-08-16 18:19:51,SUCCESS
+balancesheet.xlsx,balancesheet,1140,2026-08-16 18:19:51,SUCCESS
+cashflow.xlsx,cashflow,1072,2026-08-16 18:19:51,SUCCESS
+analysis.xlsx,analysis,16,2026-08-16 18:19:51,SUCCESS
+documents.xlsx,documents,1457,2026-08-16 18:19:51,SUCCESS
+sectors.xlsx,sectors,92,2026-08-16 18:19:51,SUCCESS
+market_cap.xlsx,market_cap,552,2026-08-16 18:19:51,SUCCESS
+stock_prices.xlsx,stock_prices,5520,2026-08-16 18:19:51,SUCCESS
+financial_ratios.xlsx,financial_ratios,1052,2026-08-16 18:19:51,SUCCESS

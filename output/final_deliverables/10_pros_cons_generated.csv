@@ -1,0 +1,583 @@
+company_id,type,rule_id,text,confidence_pct
+ABB,con,CON-12,5-year revenue CAGR of 6.30% indicates relatively moderate business growth,65
+ABB,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,91
+ABB,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+ABB,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+ABB,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+ABB,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,76
+ABB,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+ADANIENSOL,con,CON-01,Debt-to-equity ratio of 2.93 is elevated for a non-financial company and warrants monitoring,74
+ADANIENSOL,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,91
+ADANIENSOL,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,71
+ADANIENSOL,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,84
+ADANIENT,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+ADANIENT,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,93
+ADANIENT,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73
+ADANIENT,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,100
+ADANIENT,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,99
+ADANIENT,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+ADANIENT,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+ADANIGREEN,con,CON-01,Debt-to-equity ratio of 6.60 is elevated for a non-financial company and warrants monitoring,100
+ADANIGREEN,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,71
+ADANIGREEN,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+ADANIGREEN,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,100
+ADANIGREEN,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+ADANIPORTS,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+ADANIPORTS,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,74
+ADANIPORTS,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+ADANIPORTS,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+ADANIPORTS,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+ADANIPOWER,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+ADANIPOWER,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+ADANIPOWER,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+ADANIPOWER,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,67
+ADANIPOWER,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,87
+ADANIPOWER,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+ADANIPOWER,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+AMBUJACEM,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+AMBUJACEM,con,CON-12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,65
+AMBUJACEM,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+AMBUJACEM,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,78
+APOLLOHOSP,con,CON-03,Operating profit margin of 12.56% is relatively modest and leaves less room for cost pressure,65
+APOLLOHOSP,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+APOLLOHOSP,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,89
+APOLLOHOSP,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,81
+APOLLOHOSP,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+APOLLOHOSP,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+ASIANPAINT,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+ASIANPAINT,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,83
+ASIANPAINT,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+ASIANPAINT,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,65
+ASIANPAINT,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+ASIANPAINT,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,77
+ASIANPAINT,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,77
+ASIANPAINT,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+ASIANPAINT,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,80
+ATGL,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+ATGL,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,77
+ATGL,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,71
+ATGL,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,81
+ATGL,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,84
+ATGL,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,71
+AXISBANK,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,92
+AXISBANK,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+AXISBANK,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,84
+AXISBANK,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,95
+AXISBANK,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+AXISBANK,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+BAJAJAUTO,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+BAJAJAUTO,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,75
+BAJAJAUTO,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+BAJAJAUTO,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+BAJAJAUTO,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,83
+BAJAJAUTO,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,67
+BAJAJFINSV,con,CON-02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,85
+BAJAJFINSV,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+BAJAJFINSV,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+BAJAJFINSV,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,79
+BAJAJFINSV,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,77
+BAJAJFINSV,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,89
+BAJAJFINSV,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,71
+BAJAJFINSV,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,76
+BAJAJFINSV,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,71
+BAJAJHLDNG,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,91
+BAJAJHLDNG,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,98
+BAJAJHLDNG,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+BAJAJHLDNG,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+BAJAJHLDNG,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,82
+BAJAJHLDNG,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,74
+BAJAJHLDNG,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+BAJAJHLDNG,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+BAJFINANCE,con,CON-02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,85
+BAJFINANCE,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+BAJFINANCE,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,87
+BAJFINANCE,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+BAJFINANCE,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,84
+BAJFINANCE,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,74
+BAJFINANCE,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,79
+BAJFINANCE,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+BAJFINANCE,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,90
+BAJFINANCE,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,75
+BANKBARODA,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+BANKBARODA,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,92
+BANKBARODA,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+BANKBARODA,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70
+BANKBARODA,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,90
+BANKBARODA,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,100
+BANKBARODA,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+BANKBARODA,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+BANKBARODA,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+BEL,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+BEL,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+BEL,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+BEL,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+BEL,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,77
+BHARTIARTL,con,CON-01,Debt-to-equity ratio of 2.61 is elevated for a non-financial company and warrants monitoring,71
+BHARTIARTL,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+BHARTIARTL,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,93
+BHARTIARTL,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+BHARTIARTL,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+BHARTIARTL,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+BHEL,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+BHEL,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,94
+BHEL,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+BHEL,con,CON-12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,85
+BHEL,pro,PRO-05,Positive operating profit margin of 2.98% indicates that the core business remains operationally profitable,65
+BOSCHLTD,con,CON-03,Operating profit margin of 12.52% is relatively modest and leaves less room for cost pressure,65
+BOSCHLTD,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+BOSCHLTD,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,81
+BOSCHLTD,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+BOSCHLTD,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,86
+BOSCHLTD,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,97
+BOSCHLTD,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+BOSCHLTD,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+BOSCHLTD,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+BPCL,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+BPCL,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,100
+BPCL,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,82
+BPCL,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+BPCL,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+BPCL,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+BRITANNIA,con,CON-12,5-year revenue CAGR of 8.69% indicates relatively moderate business growth,65
+BRITANNIA,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+BRITANNIA,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,96
+BRITANNIA,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+BRITANNIA,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,74
+BRITANNIA,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+CANBK,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+CANBK,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,91
+CANBK,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+CANBK,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,71
+CANBK,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,99
+CANBK,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,100
+CANBK,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,84
+CANBK,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+CANBK,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+CANBK,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+CHOLAFIN,con,CON-02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,85
+CHOLAFIN,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+CHOLAFIN,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+CHOLAFIN,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,90
+CHOLAFIN,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+CHOLAFIN,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,79
+CHOLAFIN,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,71
+CHOLAFIN,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,75
+CHOLAFIN,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,97
+CHOLAFIN,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,87
+CHOLAFIN,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,74
+CIPLA,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+CIPLA,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+CIPLA,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+CIPLA,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,69
+CIPLA,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+CIPLA,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,79
+CIPLA,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,91
+CIPLA,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+COALINDIA,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+COALINDIA,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+COALINDIA,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+COALINDIA,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+COALINDIA,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,82
+COALINDIA,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,87
+COALINDIA,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,70
+COALINDIA,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,84
+DABUR,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+DABUR,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+DABUR,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+DABUR,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,82
+DIVISLAB,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+DIVISLAB,con,CON-09,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,85
+DIVISLAB,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,71
+DIVISLAB,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+DLF,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,86
+DLF,con,CON-12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,92
+DLF,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+DLF,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,81
+DLF,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,78
+DLF,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+DLF,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,94
+DMART,con,CON-03,Operating profit margin of 8.08% is relatively modest and leaves less room for cost pressure,65
+DMART,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,76
+DMART,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,69
+DMART,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+DMART,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,80
+DMART,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,70
+DRREDDY,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+DRREDDY,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+DRREDDY,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,72
+DRREDDY,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,70
+DRREDDY,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+DRREDDY,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,83
+DRREDDY,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+DRREDDY,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,86
+EICHERMOT,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+EICHERMOT,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+EICHERMOT,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,67
+EICHERMOT,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+EICHERMOT,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,87
+EICHERMOT,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,69
+EICHERMOT,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+EICHERMOT,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,74
+GAIL,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+GAIL,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+GAIL,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+GODREJCP,con,CON-04,Company reported a net loss in the most recent financial year,95
+GODREJCP,pro,PRO-05,Positive operating profit margin of 20.98% indicates that the core business remains operationally profitable,65
+GRASIM,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+GRASIM,con,CON-09,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,85
+GRASIM,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+GRASIM,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,79
+GRASIM,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,90
+GRASIM,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,96
+HAL,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+HAL,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+HAL,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,79
+HAL,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,75
+HAL,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+HAL,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,79
+HAL,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,88
+HAL,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+HAVELLS,con,CON-03,Operating profit margin of 10.12% is relatively modest and leaves less room for cost pressure,65
+HAVELLS,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+HAVELLS,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,78
+HCLTECH,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+HCLTECH,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,75
+HCLTECH,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+HCLTECH,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+HCLTECH,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+HDFCBANK,con,CON-06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,72
+HDFCBANK,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,85
+HDFCBANK,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+HDFCBANK,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,79
+HDFCBANK,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+HDFCBANK,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,71
+HDFCBANK,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,87
+HDFCBANK,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,66
+HDFCBANK,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,69
+HDFCLIFE,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+HDFCLIFE,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,91
+HDFCLIFE,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+HDFCLIFE,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+HDFCLIFE,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+HEROMOTOCO,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+HEROMOTOCO,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+HEROMOTOCO,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+HEROMOTOCO,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+HEROMOTOCO,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+HINDALCO,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+HINDALCO,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+HINDALCO,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,68
+HINDALCO,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+HINDALCO,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,78
+HINDALCO,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,83
+HINDUNILVR,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+HINDUNILVR,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+HINDUNILVR,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+HINDUNILVR,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+HINDUNILVR,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,87
+HINDUNILVR,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+HINDUNILVR,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,68
+ICICIBANK,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+ICICIBANK,con,CON-06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,74
+ICICIBANK,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,84
+ICICIBANK,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+ICICIBANK,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70
+ICICIBANK,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+ICICIBANK,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,100
+ICICIBANK,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,82
+ICICIBANK,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+ICICIBANK,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+ICICIBANK,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+ICICIGI,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+ICICIGI,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+ICICIGI,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+ICICIGI,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+ICICIGI,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,82
+ICICIPRULI,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+ICICIPRULI,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,100
+ICICIPRULI,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+ICICIPRULI,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+INDIGO,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+INDIGO,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+INDIGO,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,74
+INDIGO,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+INDIGO,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,100
+INDIGO,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,99
+INDIGO,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,86
+INDIGO,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+INDIGO,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+INDIGO,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+INDUSINDBK,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+INDUSINDBK,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,89
+INDUSINDBK,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+INDUSINDBK,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,66
+INDUSINDBK,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,92
+INDUSINDBK,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,68
+INDUSINDBK,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,67
+INDUSINDBK,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+INDUSINDBK,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,78
+INFY,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+INFY,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,91
+INFY,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+INFY,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+INFY,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,86
+IOC,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+IOC,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,65
+IOC,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,80
+IOC,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,75
+IOC,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+IRCTC,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+IRCTC,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+IRCTC,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,71
+IRCTC,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,84
+IRCTC,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,79
+IRCTC,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+IRCTC,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,92
+IRCTC,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,87
+IRCTC,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+IRFC,con,CON-06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,74
+IRFC,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,83
+IRFC,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+IRFC,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73
+IRFC,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+IRFC,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,70
+IRFC,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,79
+IRFC,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,75
+IRFC,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,73
+IRFC,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+ITC,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+ITC,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,84
+ITC,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+ITC,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,89
+ITC,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+ITC,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,86
+ITC,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,69
+ITC,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+JINDALSTEL,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+JINDALSTEL,pro,PRO-05,Positive operating profit margin of 20.26% indicates that the core business remains operationally profitable,65
+JIOFIN,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,97
+JIOFIN,pro,PRO-03,Debt-free balance sheet provides financial flexibility and eliminates interest burden,95
+JIOFIN,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+JIOFIN,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+JIOFIN,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,80
+JIOFIN,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+JSWENERGY,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+JSWENERGY,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,88
+JSWENERGY,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+JSWENERGY,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,65
+JSWENERGY,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,75
+JSWENERGY,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,92
+JSWSTEEL,con,CON-01,Debt-to-equity ratio of 1.20 indicates meaningful financial leverage that should be monitored,65
+JSWSTEEL,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73
+JSWSTEEL,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,67
+KOTAKBANK,con,CON-06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,75
+KOTAKBANK,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,78
+KOTAKBANK,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+KOTAKBANK,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+KOTAKBANK,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,66
+KOTAKBANK,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,74
+KOTAKBANK,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+KOTAKBANK,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,79
+LICI,con,CON-03,Operating profit margin of 3.87% is relatively modest and leaves less room for cost pressure,65
+LICI,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+LICI,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+LICI,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,100
+LICI,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+LICI,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,84
+LICI,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+LODHA,con,CON-12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,100
+LODHA,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,67
+LODHA,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+LODHA,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+LT,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+LT,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+LT,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+LT,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+LTIM,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+LTIM,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+LTIM,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,81
+LTIM,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+LTIM,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,96
+LTIM,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,72
+LTIM,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+LTIM,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,87
+M&M,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,85
+M&M,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+M&M,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,70
+MARUTI,con,CON-03,Operating profit margin of 13.13% is relatively modest and leaves less room for cost pressure,65
+MARUTI,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+MARUTI,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+MARUTI,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,71
+MARUTI,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+MARUTI,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,76
+MARUTI,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+MOTHERSON,con,CON-03,Operating profit margin of 9.45% is relatively modest and leaves less room for cost pressure,65
+MOTHERSON,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+MOTHERSON,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,76
+MOTHERSON,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+MOTHERSON,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82
+NAUKRI,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+NAUKRI,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,93
+NAUKRI,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,69
+NAUKRI,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,71
+NAUKRI,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+NESTLEIND,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+NESTLEIND,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+NESTLEIND,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+NESTLEIND,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+NESTLEIND,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,84
+NESTLEIND,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,66
+NESTLEIND,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,66
+NHPC,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+NHPC,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+NHPC,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,80
+NHPC,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,94
+NHPC,con,CON-12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,90
+NHPC,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+NHPC,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+NHPC,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,82
+NHPC,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,77
+NTPC,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,83
+NTPC,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,73
+NTPC,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,65
+ONGC,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+ONGC,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+ONGC,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+ONGC,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,92
+ONGC,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,82
+ONGC,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+ONGC,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+PFC,con,CON-06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,88
+PFC,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,90
+PFC,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+PFC,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,82
+PFC,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,88
+PFC,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,69
+PFC,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,79
+PFC,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,88
+PIDILITIND,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+PIDILITIND,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+PIDILITIND,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,68
+PIDILITIND,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+PNB,con,CON-06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,96
+PNB,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+PNB,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,67
+POWERGRID,con,CON-12,5-year revenue CAGR of 5.51% indicates relatively moderate business growth,65
+POWERGRID,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+POWERGRID,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+POWERGRID,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,80
+POWERGRID,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,72
+POWERGRID,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+RECLTD,con,CON-02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,85
+RECLTD,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+RECLTD,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,72
+RECLTD,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+RECLTD,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,100
+RECLTD,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,70
+RECLTD,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,81
+RECLTD,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+RELIANCE,con,CON-10,Return on capital employed of 13.81% is relatively modest and warrants monitoring,65
+RELIANCE,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,86
+RELIANCE,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,75
+SBILIFE,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,95
+SBILIFE,pro,PRO-03,Debt-free balance sheet provides financial flexibility and eliminates interest burden,95
+SBILIFE,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,84
+SBILIFE,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+SBIN,con,CON-03,Operating profit margin of -13.73% is relatively modest and leaves less room for cost pressure,65
+SBIN,pro,PRO-02,The company generated positive free cash flow in the latest available financial year,65
+SHREECEM,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+SHREECEM,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+SHREECEM,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,81
+SHREECEM,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,67
+SHREECEM,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+SHRIRAMFIN,con,CON-02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,85
+SHRIRAMFIN,con,CON-06,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,86
+SHRIRAMFIN,con,CON-10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,87
+SHRIRAMFIN,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,100
+SHRIRAMFIN,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,72
+SHRIRAMFIN,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,73
+SHRIRAMFIN,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,71
+SHRIRAMFIN,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+SHRIRAMFIN,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,76
+SIEMENS,con,CON-03,Operating profit margin of 13.96% is relatively modest and leaves less room for cost pressure,65
+SIEMENS,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+SIEMENS,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,83
+SIEMENS,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,74
+SIEMENS,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+SIEMENS,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82
+SUNPHARMA,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+SUNPHARMA,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,69
+SUNPHARMA,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,72
+SUNPHARMA,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+SUNPHARMA,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,84
+SUNPHARMA,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,94
+SUNPHARMA,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,93
+SUNPHARMA,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+TATACONSUM,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+TATACONSUM,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+TATACONSUM,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,67
+TATACONSUM,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,67
+TATACONSUM,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+TATACONSUM,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,73
+TATACONSUM,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,76
+TATAMOTORS,con,CON-03,Operating profit margin of 13.60% is relatively modest and leaves less room for cost pressure,65
+TATAMOTORS,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,83
+TATAMOTORS,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+TATAMOTORS,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+TATAPOWER,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,85
+TATAPOWER,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,67
+TATAPOWER,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,75
+TATAPOWER,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,84
+TATAPOWER,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,86
+TATASTEEL,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+TATASTEEL,con,CON-04,Company reported a net loss in the most recent financial year,95
+TATASTEEL,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+TATASTEEL,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+TATASTEEL,con,CON-09,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,85
+TATASTEEL,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,80
+TATASTEEL,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+TCS,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+TCS,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+TCS,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+TCS,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,68
+TCS,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,100
+TCS,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+TECHM,con,CON-03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+TECHM,con,CON-05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+TECHM,con,CON-07,"Dividend payout ratio above 100% means the company is paying dividends from reserves, which is unsustainable",95
+TECHM,con,CON-09,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,85
+TECHM,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+TECHM,pro,PRO-07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,86
+TITAN,con,CON-01,Debt-to-equity ratio of 2.22 is elevated for a non-financial company and warrants monitoring,67
+TITAN,con,CON-08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+TITAN,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,83
+TITAN,pro,PRO-01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,89
+TITAN,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,77
+TITAN,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,65
+TITAN,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,80
+TITAN,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,74
+TITAN,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+TORNTPHARM,con,CON-12,5-year revenue CAGR of 6.93% indicates relatively moderate business growth,65
+TORNTPHARM,pro,PRO-02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+TORNTPHARM,pro,PRO-05,Operating profit margin above 25% indicates strong pricing power and cost discipline,78
+TORNTPHARM,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,81
+TORNTPHARM,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,96
+TORNTPHARM,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+TORNTPHARM,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+TORNTPHARM,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+TRENT,con,CON-04,Available financial history is insufficient to establish a qualifying negative financial signal under the configured rules,61
+TRENT,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,100
+TRENT,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,100
+TRENT,pro,PRO-08,Consistent dividend yield above 2% backed by positive free cash flow,82
+TRENT,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,100
+TRENT,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+TRENT,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,100
+TRENT,pro,PRO-12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+TVSMOTOR,con,CON-01,Debt-to-equity ratio of 3.83 is elevated for a non-financial company and warrants monitoring,83
+TVSMOTOR,con,CON-02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,85
+TVSMOTOR,con,CON-11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,85
+TVSMOTOR,pro,PRO-04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,66
+TVSMOTOR,pro,PRO-06,Net profit compounding at above 20% CAGR over 5 years creates significant shareholder value,69
+TVSMOTOR,pro,PRO-09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,80
+TVSMOTOR,pro,PRO-10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+TVSMOTOR,pro,PRO-11,Revenue growing slower than profits shows improving operating leverage and scale benefits,78

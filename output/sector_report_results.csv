@@ -1,0 +1,12 @@
+sector,company_count,status,file
+Communication Services,2,PASS,D:\document_curr\nifty100_project\output\reports\sector\Communication_Services_report.pdf
+Consumer Discretionary,14,PASS,D:\document_curr\nifty100_project\output\reports\sector\Consumer_Discretionary_report.pdf
+Consumer Staples,7,PASS,D:\document_curr\nifty100_project\output\reports\sector\Consumer_Staples_report.pdf
+Energy,14,PASS,D:\document_curr\nifty100_project\output\reports\sector\Energy_report.pdf
+Financials,22,PASS,D:\document_curr\nifty100_project\output\reports\sector\Financials_report.pdf
+Healthcare,6,PASS,D:\document_curr\nifty100_project\output\reports\sector\Healthcare_report.pdf
+Industrials,10,PASS,D:\document_curr\nifty100_project\output\reports\sector\Industrials_report.pdf
+Information Technology,5,PASS,D:\document_curr\nifty100_project\output\reports\sector\Information_Technology_report.pdf
+Materials,9,PASS,D:\document_curr\nifty100_project\output\reports\sector\Materials_report.pdf
+Real Estate,2,PASS,D:\document_curr\nifty100_project\output\reports\sector\Real_Estate_report.pdf
+Unknown,1,PASS,D:\document_curr\nifty100_project\output\reports\sector\Unknown_report.pdf
